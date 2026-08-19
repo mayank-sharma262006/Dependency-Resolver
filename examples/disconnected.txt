@@ -1,0 +1,6 @@
+# Two unrelated dependency chains in the same manifest.
+frontend: ui-kit
+ui-kit:
+
+worker: queue
+queue:

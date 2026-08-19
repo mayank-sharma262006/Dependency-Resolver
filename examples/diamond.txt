@@ -1,0 +1,4 @@
+app: libnetwork libui
+libnetwork: libcore
+libui: libcore
+libcore:
